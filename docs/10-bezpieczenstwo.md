@@ -115,4 +115,4 @@ Backup uznaje się za sprawdzony dopiero, gdy udało się odtworzyć kompletny d
 - [ ] Logi, alerty, obsługa incydentu i lista kontaktów są gotowe.
 - [ ] Ryzyka nieusunięte mają formalną decyzję oraz plan ograniczenia.
 
-W praktyce: audyt *(wkrótce)* · przykład multi-company *(wkrótce)*.
+W praktyce: [audyt](20-audyt-istniejacego-odoo.md) · [przykład multi-company](../przyklady/multi-company-uprawnienia.md).

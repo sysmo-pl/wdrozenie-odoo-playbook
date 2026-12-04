@@ -29,17 +29,17 @@ Numery rozdziałów oznaczają kolejność powstania, nie kolejność czytania, 
 
 ## 4. Testy, start i utrzymanie
 
-- 11: Testy UAT i scenariusze end-to-end *(wkrótce)*
-- 12: Go-Live, GO/NO-GO i plan awaryjny *(wkrótce)*
-- 13: Hypercare i utrzymanie *(wkrótce)*
-- 14: Zarządzanie zmianą i szkolenia *(wkrótce)*
-- 15: Ryzyka i antywzorce *(wkrótce)*
-- 18: Katalog błędów wdrożeń *(wkrótce)*
-- 20: Audyt istniejącego Odoo *(wkrótce)*
+- [11: Testy UAT i scenariusze end-to-end](11-testy-uat.md)
+- [12: Go-Live, GO/NO-GO i plan awaryjny](12-go-live.md)
+- [13: Hypercare i utrzymanie](13-hypercare-utrzymanie.md)
+- [14: Zarządzanie zmianą i szkolenia](14-zmiana-i-szkolenia.md)
+- [15: Ryzyka i antywzorce](15-ryzyka-antywzorce.md)
+- [18: Katalog błędów wdrożeń](18-katalog-bledow-wdrozen.md)
+- [20: Audyt istniejącego Odoo](20-audyt-istniejacego-odoo.md)
 
 ## 5. FAQ, słownik i źródła
 
-- 25: FAQ *(wkrótce)*
+- [25: FAQ](25-faq-eksperckie.md)
 - [16: Słownik pojęć](16-slownik.md)
 - [17: Źródła i różnice między wersjami Odoo 16–20](17-zrodla-wersje.md)
 

@@ -29,4 +29,4 @@ Definicja poziomów: `[co oznacza wpływ 1–5, jakie progi eskalacji i kryteria
 - Zmiana zakresu jest zatwierdzana przed realizacją i przypisana do wymagań/UAT.
 - Ryzyko z obszaru bezpieczeństwa i danych nie może zostać „zaakceptowane technicznie” bez właściwego właściciela biznesowego lub security.
 
-Instrukcja: ryzyka i antywzorce *(wkrótce)*
+Instrukcja: [ryzyka i antywzorce](../docs/15-ryzyka-antywzorce.md)

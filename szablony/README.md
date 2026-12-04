@@ -14,9 +14,9 @@
 | [Plan migracji](plan-migracji.md) | Przed dry-run i cutover | Właściciel danych |
 | [Karta zmiany modułu Python](karta-zmiany-modulu.md) | Przed custom developmentem | Biznes + tech lead |
 | [ADR: decyzja architektoniczna](adr-decyzja-architektoniczna.md) | Po wyborze wariantu rozwiązania | Decydent + tech lead |
-| Karta audytu Odoo *(wkrótce)* | Przed przejęciem utrzymania lub upgrade | Właściciel audytu |
-| Scenariusz UAT *(wkrótce)* | Przed testami akceptacyjnymi | Key user / właściciel |
-| Checklista Go-Live *(wkrótce)* | Przed produkcją | Sponsor + tech lead |
+| [Karta audytu Odoo](karta-audytu.md) | Przed przejęciem utrzymania lub upgrade | Właściciel audytu |
+| [Scenariusz UAT](scenariusz-uat.md) | Przed testami akceptacyjnymi | Key user / właściciel |
+| [Checklista Go-Live](checklista-go-live.md) | Przed produkcją | Sponsor + tech lead |
 | [Rejestr ryzyk/decyzji](rejestr-ryzyk-decyzji.md) | Od pierwszego dnia | PM i właściwy decydent |
 
 Pytania do warsztatów są w [rozdziale 03](../docs/03-pytania-do-klienta.md).

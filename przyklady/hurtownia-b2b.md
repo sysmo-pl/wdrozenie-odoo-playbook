@@ -91,5 +91,5 @@ Po starcie: zespół monitoruje najstarsze zaległe zdarzenia, różnice stanów
 - [Proces i FIT/GAP](../szablony/karta-procesu.md), [rejestr wymagań](../szablony/rejestr-wymagan.md).
 - [Karta integracji](../szablony/karta-integracji.md) z idempotencją, retry i uzgadnianiem.
 - [Plan migracji](../szablony/plan-migracji.md) z odchyleniami po dry-run.
-- Scenariusze UAT *(wkrótce)* podpisane przez key users.
-- Checklista startu *(wkrótce)* i formalna decyzja sponsora.
+- [Scenariusze UAT](../szablony/scenariusz-uat.md) podpisane przez key users.
+- [Checklista startu](../szablony/checklista-go-live.md) i formalna decyzja sponsora.

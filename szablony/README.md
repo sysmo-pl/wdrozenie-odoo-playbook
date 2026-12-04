@@ -16,6 +16,7 @@
 | [ADR: decyzja architektoniczna](adr-decyzja-architektoniczna.md) | Po wyborze wariantu rozwiązania | Decydent + tech lead |
 | [Karta audytu Odoo](karta-audytu.md) | Przed przejęciem utrzymania lub upgrade | Właściciel audytu |
 | [Scenariusz UAT](scenariusz-uat.md) | Przed testami akceptacyjnymi | Key user / właściciel |
+| [Test KSeF w Odoo](checklista-ksef-test.md) | Na kopii bazy, przed pierwszą fakturą w produkcyjnym KSeF | Księgowość + tech lead |
 | [Checklista Go-Live](checklista-go-live.md) | Przed produkcją | Sponsor + tech lead |
 | [Rejestr ryzyk/decyzji](rejestr-ryzyk-decyzji.md) | Od pierwszego dnia | PM i właściwy decydent |
 

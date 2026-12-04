@@ -65,7 +65,7 @@ Terminy obowiązku KSeF (stan na listopad 2026 r.):
 
 Decyzje: który system wystawia fakturę (Odoo czy zewnętrzny program księgowy), kto ma uprawnienia w KSeF i jakim sposobem się uwierzytelnia, jak obsługiwać odrzucenie, ponowienie i korektę, kto dostaje powiadomienie o błędzie, jak wygląda raport uzgodnienia dokumentów i procedura na czas niedostępności KSeF.
 
-Zademonstruj na środowisku testowym KSeF: faktura → wysyłka → potwierdzony status → odrzucenie → poprawa danych → ponowna wysyłka bez duplikatu → korekta → pobranie faktury kosztowej. Na kopii produkcji wyłącz wysyłkę do produkcyjnego KSeF.
+Zademonstruj na środowisku testowym KSeF: faktura → wysyłka → potwierdzony status → odrzucenie → poprawa danych → ponowna wysyłka bez duplikatu → korekta → pobranie faktury kosztowej. Na kopii produkcji wyłącz wysyłkę do produkcyjnego KSeF. Pełną listę testów, z przełączeniem modułu na testowe API, zawiera szablon [test KSeF w Odoo przed uruchomieniem](../szablony/checklista-ksef-test.md).
 
 Pułapki: oznaczenie „wysłano” traktowane jak „przyjęto” bez potwierdzenia z KSeF; automatyczne ponawianie bez sprawdzenia stanu dokumentu; moduł dodatkowy w Odoo 16–17 bez obsługi aktualnej struktury FA(3); brak właściciela certyfikatu i terminu jego odnowienia.
 

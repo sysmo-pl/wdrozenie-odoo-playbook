@@ -28,7 +28,7 @@ Ostatni przegląd źródeł: 14 listopada 2026 r. Punkt odniesienia: Odoo 20.0. 
 | Odoo Studio | Tylko Enterprise | Tylko Enterprise | Tylko Enterprise | Tylko Enterprise |
 | Własne moduły Python | Odoo.sh, on-premise; nie Odoo Online | jw. | jw. | jw. |
 
-Usunięcie usług `common` i `object` XML-RPC/JSON-RPC producent zapowiada na Odoo 22 (jesień 2028). Źródła: [External JSON-2 API (20.0)](https://www.odoo.com/documentation/20.0/developer/reference/external_api.html), [Poland (20.0)](https://www.odoo.com/documentation/20.0/applications/finance/fiscal_localizations/poland.html), [Odoo 20 release notes](https://www.odoo.com/odoo-20-release-notes). Moduł `l10n_pl_edi` opisuje też [dokumentacja 18.0](https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/poland.html).
+Usunięcie usług `common` i `object` XML-RPC/JSON-RPC producent zapowiada na Odoo 22 (jesień 2028). Źródła: [External JSON-2 API (20.0)](https://www.odoo.com/documentation/20.0/developer/reference/external_api.html), [Poland (20.0)](https://www.odoo.com/documentation/20.0/applications/finance/fiscal_localizations/poland.html), [Odoo 20 release notes](https://www.odoo.com/odoo-20-release-notes). Moduł `l10n_pl_edi` opisuje też [dokumentacja 18.0](https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/poland.html). Szczegóły, których dokumentacja nie podaje (wybór testowego API parametrem `l10n_pl_edi_ksef.mode`, statusy, rodzaje faktur KOR, ZAL, ROZ i ich korekty KOR_ZAL, KOR_ROZ), sprawdziliśmy 4 grudnia 2026 r. w [kodzie modułu, gałąź 18.0](https://github.com/odoo/odoo/tree/18.0/addons/l10n_pl_edi); korzysta z nich [szablon testu KSeF](../szablony/checklista-ksef-test.md).
 
 ## Trzy istotne zastrzeżenia wersji
 
@@ -42,6 +42,7 @@ Usunięcie usług `common` i `object` XML-RPC/JSON-RPC producent zapowiada na Od
 - [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html), praktyki zarządzania sekretami.
 - [EDPB](https://www.edpb.europa.eu/), materiały dotyczące ochrony danych osobowych w UE.
 - [Ministerstwo Finansów: KSeF](https://ksef.podatki.gov.pl/), bieżące źródło zasad dotyczących KSeF. Terminy podane w sekcji [KSeF w Odoo](06-konfiguracja-obszarow.md#6-ksef-w-odoo) są oznaczone datą stanu i wymagają okresowej weryfikacji.
+- [podatki.gov.pl: nowe wzory struktur JPK_VAT](https://www.podatki.gov.pl/aktualnosci/nowe-wzory-struktur-jpk_vat-dostepne-na-epuap), numer KSeF i oznaczenia OFF, BFK, DI w ewidencji od 1 lutego 2026 r.
 
 ## Jak aktualizować tę bazę wiedzy
 

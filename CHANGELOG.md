@@ -2,6 +2,11 @@
 
 Wersje według SemVer: 1.0.x to poprawki, 1.x.0 nowe rozdziały.
 
+## [1.2.1] - 2026-12-04
+
+- Nowy szablon: test KSeF w Odoo przed uruchomieniem (środowisko testowe, wysyłka i UPO, odrzucenia, korekty, zaliczki, tryby offline, faktury kosztowe, JPK).
+- Link do szablonu w sekcji KSeF rozdziału 06; nowe źródła w rozdziale 17.
+
 ## [1.2.0] - 2026-12-04
 
 Odbiór i utrzymanie.

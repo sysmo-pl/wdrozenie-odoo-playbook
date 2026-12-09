@@ -2,6 +2,10 @@
 
 Wersje według SemVer: 1.0.x to poprawki, 1.x.0 nowe rozdziały.
 
+## [1.2.2] - 2026-12-07
+
+- Nowy przykład: zwroty i reklamacje w sklepie zintegrowanym z Odoo (przyjęcie zwrotu, korekta i KSeF, zwrot płatności, statusy w sklepie, typowe błędy integracji, scenariusz UAT).
+
 ## [1.2.1] - 2026-12-04
 
 - Nowy szablon: test KSeF w Odoo przed uruchomieniem (środowisko testowe, wysyłka i UPO, odrzucenia, korekty, zaliczki, tryby offline, faktury kosztowe, JPK).

@@ -8,7 +8,7 @@ Jeśli nie wiesz, od czego zacząć, otwórz [START-HERE](START-HERE.md).
 
 - [Spis rozdziałów](docs/README.md), m.in. [etapy wdrożenia](docs/01-etapy-wdrozenia.md), [pytania do klienta](docs/03-pytania-do-klienta.md), [FIT/GAP](docs/04-mapa-procesow-fit-gap.md), [moduły Python](docs/08-standard-modulow-python.md), [integracje API](docs/09-standard-integracji-api.md), [migracja danych](docs/07-migracja-danych.md), [Go-Live](docs/12-go-live.md), [KSeF w Odoo](docs/06-konfiguracja-obszarow.md#6-ksef-w-odoo) i [FAQ](docs/25-faq-eksperckie.md)
 - [Szablony](szablony/README.md): karta projektu, rejestr wymagań, scenariusz UAT, checklista Go-Live, [test KSeF w Odoo](szablony/checklista-ksef-test.md) i inne
-- [Przykłady](przyklady/README.md): sześć scenariuszy do warsztatów; firmy, liczby i dokumenty są w nich zmyślone (syntetyczne), nie pochodzą od klientów
+- [Przykłady](przyklady/README.md): siedem scenariuszy do warsztatów; firmy, liczby i dokumenty są w nich zmyślone (syntetyczne), nie pochodzą od klientów
 - [Słownik pojęć](docs/16-slownik.md)
 
 Repozytorium nie zawiera kodu ani danych klientów.
@@ -19,7 +19,7 @@ Odoo 16–19 i nowsze, w tym 20, Community i Enterprise. Szczegóły techniczne 
 
 ## Licencja
 
-Wersja 1.2.1, aktualizacja 4 grudnia 2026 r. Treść: [CC BY 4.0](LICENCJA.md). Historia zmian: [CHANGELOG](CHANGELOG.md), cytowanie: [CITATION.cff](CITATION.cff). Zgłoszenia: [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
+Wersja 1.2.2, aktualizacja 7 grudnia 2026 r. Treść: [CC BY 4.0](LICENCJA.md). Historia zmian: [CHANGELOG](CHANGELOG.md), cytowanie: [CITATION.cff](CITATION.cff). Zgłoszenia: [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
 
 Odoo jest znakiem towarowym Odoo S.A. To niezależne opracowanie, a nie oficjalna dokumentacja Odoo.
 

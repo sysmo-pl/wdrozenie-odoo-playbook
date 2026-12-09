@@ -10,5 +10,6 @@ Scenariusze do warsztatów i szkoleń zespołu. Są syntetyczne: firmy, liczby i
 | [Usługi: ewidencja czasu i faktura](uslugi-timesheet-fakturowanie.md) | Akceptacja godzin, korekty i dostęp wielospółkowy |
 | [Multi-company: uprawnienia](multi-company-uprawnienia.md) | Dostęp do spółek, raportów, załączników i API |
 | [Migracja otwartych zamówień](migracja-otwarte-zamowienia.md) | Częściowe dostawy i zapobieganie podwójnym wydaniom |
+| [Sklep: zwroty i reklamacje](sklep-zwroty-reklamacje.md) | Przyjęcie zwrotu, korekta w KSeF, zwrot płatności i statusy w sklepie |
 
 Najlepiej wziąć przykład najbliższy branży klienta i poprosić key userów, żeby opisali własne wyjątki. Różnice zapisujemy w [karcie procesu](../szablony/karta-procesu.md), testy w [scenariuszu UAT](../szablony/scenariusz-uat.md), a decyzje w [ADR](../szablony/adr-decyzja-architektoniczna.md). Dane rzeczywiste przechowuj wyłącznie w prywatnym systemie.

@@ -2,7 +2,7 @@
 
 Playbook dotyczy Odoo 16–19 i nowszych; szczegóły techniczne sprawdzono w dokumentacji Odoo 20.0 (wydanej we wrześniu 2026 r.). Najważniejsze różnice między wersjami dotyczą zewnętrznego API (JSON-2 od 19.0, wycofywanie XML-RPC/JSON-RPC), KSeF (standardowy moduł `l10n_pl_edi` od 18.0) i ograniczeń hostingu. Przed decyzją projektową zawsze potwierdź zachowanie w wersji i edycji klienta.
 
-Ostatni przegląd źródeł: 14 listopada 2026 r. Punkt odniesienia: Odoo 20.0. Materiały w repozytorium są niezależnym opracowaniem procedur projektowych, a nie kopią dokumentacji producenta.
+Ostatni przegląd źródeł: 14 listopada 2026 r.; licencje, hosting i cennik: 10 grudnia 2026 r. Punkt odniesienia: Odoo 20.0. Materiały w repozytorium są niezależnym opracowaniem procedur projektowych, a nie kopią dokumentacji producenta.
 
 ## Dokumentacja producenta
 
@@ -18,6 +18,10 @@ Ostatni przegląd źródeł: 14 listopada 2026 r. Punkt odniesienia: Odoo 20.0. 
 | Hosting | https://www.odoo.com/documentation/20.0/administration/hosting.html | Możliwość własnych modułów dla wybranego modelu hostingu |
 | Deployment on-premise | https://www.odoo.com/documentation/20.0/administration/on_premise/deploy.html | Hardening i kopie zapasowe |
 | Upgrade | https://www.odoo.com/documentation/20.0/administration/upgrade.html | Plan migracji bazy i kompatybilności modułów |
+| Odoo.sh: tworzenie projektu | https://www.odoo.com/documentation/20.0/administration/odoo_sh/getting_started/create.html | Repozytorium GitHub, kod subskrypcji Enterprise z Odoo.sh |
+| Community → Enterprise | https://www.odoo.com/documentation/20.0/administration/on_premise/community_to_enterprise.html | Kroki zmiany edycji na własnym serwerze |
+| Licencje | https://www.odoo.com/documentation/20.0/legal/licenses.html | LGPLv3 (Community), Odoo Enterprise Edition License, licencje aplikacji |
+| Porównanie edycji i cennik (strony odoo.com, odczyt 10 grudnia 2026 r.) | https://www.odoo.com/page/editions, https://www.odoo.com/pricing | Aplikacje w edycji klienta, aktualne plany i warunki |
 
 ## Różnice między wersjami Odoo istotne dla wdrożenia
 

@@ -2,6 +2,11 @@
 
 Wersje według SemVer: 1.0.x to poprawki, 1.x.0 nowe rozdziały.
 
+## [1.2.3] - 2026-12-10
+
+- FAQ (rozdział 25): trzy nowe pytania o edycję Community lub Enterprise, hosting (Odoo Online, Odoo.sh, własny serwer) i licencje Odoo.
+- Nowe źródła w rozdziale 17: licencje, przejście z Community na Enterprise, tworzenie projektu Odoo.sh, porównanie edycji i cennik.
+
 ## [1.2.2] - 2026-12-07
 
 - Nowy przykład: zwroty i reklamacje w sklepie zintegrowanym z Odoo (przyjęcie zwrotu, korekta i KSeF, zwrot płatności, statusy w sklepie, typowe błędy integracji, scenariusz UAT).

@@ -66,6 +66,24 @@ Nie w pełni. Poza interfejsem technicznym liczą się znaczenie statusów (wys�
 
 Tak. Od Odoo 18 lokalizacja polska zawiera standardowy moduł `l10n_pl_edi` (Community i Enterprise), który generuje fakturę w strukturze FA(3), wysyła ją do KSeF i pobiera faktury kosztowe; w dokumentacji Odoo 20.0 uwierzytelnienie opisano certyfikatem KSeF. Moduł jest w aktualnym kodzie serii 18.0: starsze instalacje Odoo 18 wymagają aktualizacji kodu. W Odoo 16–17 standardowej obsługi nie ma: potrzebny jest moduł dodatkowy (zewnętrzny lub dedykowany) albo aktualizacja do wersji 18 lub nowszej. Terminy obowiązku KSeF i zasady trybów awaryjnych sprawdzaj na [ksef.podatki.gov.pl](https://ksef.podatki.gov.pl/). [KSeF w Odoo](06-konfiguracja-obszarow.md#6-ksef-w-odoo).
 
+## 17. Odoo Community czy Enterprise?
+
+Odoo opisuje Community jako wersję open source, a Enterprise jako wersję licencjonowaną, zbudowaną na Community. Różnica ma znaczenie projektowe, nie tylko kosztowe. Odoo Studio jest tylko w Enterprise, a hosting u producenta (Odoo Online, Odoo.sh) działa w ramach planów z cennika Odoo (Odoo.sh tylko w planie Custom). Community instaluje się na własnym serwerze; za aktualizacje, kopie zapasowe i bezpieczeństwo odpowiada wtedy firma albo jej dostawca. Moduł KSeF `l10n_pl_edi` jest w obu edycjach (od Odoo 18).
+
+Przed wyborem sprawdź na [porównaniu edycji](https://www.odoo.com/page/editions), czy aplikacje z procesów krytycznych są w Community. Przejście z Community na Enterprise na własnym serwerze dokumentacja Odoo 20.0 opisuje jako: kopia zapasowa bazy, dołożenie kodu Enterprise (pakiet, instalator albo ścieżka addons), instalacja modułu `web_enterprise` i wpisanie kodu subskrypcji ([instrukcja](https://www.odoo.com/documentation/20.0/administration/on_premise/community_to_enterprise.html)). Decyzję zapisz jako ADR. [Architektura i hosting](05-architektura-srodowiska.md), [ADR](24-decyzje-architektoniczne-adr.md).
+
+## 18. Odoo Online, Odoo.sh czy własny serwer?
+
+Zacznij od pytania, czy projekt potrzebuje własnych modułów Python. Odoo Online ich nie przyjmie: dokumentacja Odoo 20.0 stwierdza, że nie jest kompatybilne z aplikacjami niestandardowymi (zob. pytanie 13). Odoo.sh to platforma chmurowa producenta, w której własne moduły trafiają do gałęzi repozytorium GitHub; do uruchomienia projektu potrzebny jest kod subskrypcji Enterprise obejmującej Odoo.sh. Własny serwer (on-premise) daje pełną kontrolę nad modułami i infrastrukturą, ale też pełną odpowiedzialność za aktualizacje, backup i monitoring.
+
+Zmiana hostingu później jest możliwa, z ograniczeniami. Przed przeniesieniem do Odoo Online trzeba odinstalować aplikacje niestandardowe, a wersje pośrednie Odoo Online nie są obsługiwane przez Odoo.sh ani on-premise (baza wymaga najpierw aktualizacji do kolejnej wersji głównej). Źródła: [hosting (20.0)](https://www.odoo.com/documentation/20.0/administration/hosting.html), [Odoo.sh: tworzenie projektu (20.0)](https://www.odoo.com/documentation/20.0/administration/odoo_sh/getting_started/create.html). [Architektura i hosting](05-architektura-srodowiska.md).
+
+## 19. Jak wygląda licencjonowanie Odoo i kto ma prawa do własnych modułów?
+
+Według strony licencji w dokumentacji Odoo 20.0 (opis dla Odoo 19) Community jest na licencji LGPLv3, a Enterprise na Odoo Enterprise Edition License v1.0. Licencja Enterprise pozwala tworzyć moduły oparte na oprogramowaniu i rozpowszechniać je na wybranej licencji, pod warunkiem że jest ona zgodna z warunkami licencji Enterprise. Samo oprogramowanie Enterprise można używać tylko z ważną subskrypcją na właściwą liczbę użytkowników. Licencja Odoo nie rozstrzyga, czy prawa do kodu dedykowanego modułu ma klient, czy wykonawca. To ustala umowa, więc zapisz w niej przeniesienie praw lub licencję oraz dostęp do repozytorium. To opis licencji producenta, nie porada prawna; przy umowie skonsultuj się z prawnikiem. Aplikacje publikowane przez Odoo SA (w tym motywy stron) mają, o ile nie zaznaczono inaczej, Odoo Proprietary License v1.0. Licencję każdego modułu z rynku aplikacji sprawdź osobno.
+
+Subskrypcja Enterprise to osobna sprawa: cennik Odoo pokazuje plany One App Free, Standard i Custom, płatne za użytkownika miesięcznie (poza planem darmowym). Hosting Odoo.sh, instalacja własna Enterprise, zewnętrzne API i Studio są w planie Custom (Studio także w One App Free, jako jedyna wybrana aplikacja), a koszt hostingu Odoo.sh nie wchodzi w cenę planu. Kwoty i warunki sprawdź w [cenniku Odoo](https://www.odoo.com/pricing) w dniu decyzji. Źródła: [licencje](https://www.odoo.com/documentation/20.0/legal/licenses.html), [cennik](https://www.odoo.com/pricing) (odczyt 10 grudnia 2026 r.).
+
 ---
 
-Stan na 14 listopada 2026 r. Źródła: [rozdział 17](17-zrodla-wersje.md).
+Stan na 14 listopada 2026 r., pytania 17–19: 10 grudnia 2026 r. Źródła: [rozdział 17](17-zrodla-wersje.md).

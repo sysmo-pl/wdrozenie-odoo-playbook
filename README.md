@@ -19,7 +19,7 @@ Odoo 16–19 i nowsze, w tym 20, Community i Enterprise. Szczegóły techniczne 
 
 ## Licencja
 
-Wersja 1.2.2, aktualizacja 7 grudnia 2026 r. Treść: [CC BY 4.0](LICENCJA.md). Historia zmian: [CHANGELOG](CHANGELOG.md), cytowanie: [CITATION.cff](CITATION.cff). Zgłoszenia: [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
+Wersja 1.2.3, aktualizacja 10 grudnia 2026 r. Treść: [CC BY 4.0](LICENCJA.md). Historia zmian: [CHANGELOG](CHANGELOG.md), cytowanie: [CITATION.cff](CITATION.cff). Zgłoszenia: [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
 
 Odoo jest znakiem towarowym Odoo S.A. To niezależne opracowanie, a nie oficjalna dokumentacja Odoo.
 
